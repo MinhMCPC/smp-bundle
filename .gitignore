@@ -1,0 +1,7 @@
+# Build outputs & caches
+target/
+build/
+.gradle/
+*.tmp
+*.log
+session.lock
